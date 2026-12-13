@@ -1,0 +1,6 @@
+{
+  "name": "KomaBob — Anime Headbop Vector Studio",
+  "description": "Interactive anime headbop vector animation presenter with adjustable speed, intensity, motion styles, iconic character forms, and themed stage backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
